@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "Miyako_BaseBody_Mark2_1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190254,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "剑.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190255,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "珂莱塔 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190256,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "Nagisa (switsuit) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190257,
@@ -71,8 +67,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "桑多涅（Sandrone）R18 Ver1.0 _HiPoly + 平面化.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190258,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "森亜るるか(Moria Luluka) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190259,
@@ -101,8 +95,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "欧根another.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190260,
@@ -116,8 +109,7 @@
   "directory": "chars/char7",
   "image": "Covers/char7.png",
   "pmx": "Sakurako_BunnyB_Hi_0.7.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190261,
@@ -131,8 +123,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "JusticeMob_BaseBody_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190262,
@@ -146,8 +137,7 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "Chloe_BaseBody_Mark2_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190263,
@@ -161,8 +151,7 @@
   "directory": "chars/char10",
   "image": "Covers/char10.png",
   "pmx": "泥岩1.3.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  },
  {
   "id": 190264,
@@ -176,7 +165,6 @@
   "directory": "chars/char11",
   "image": "Covers/char11.png",
   "pmx": "洛可可 R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_25/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_25/"
  }
 ]
